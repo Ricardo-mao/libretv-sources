@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-25 12:45 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-25 12:47 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -75,11 +75,6 @@
     {
       "name": "最大",
       "url": "http://zuidazy.me/api.php/provide/vod/",
-      "isAdult": false
-    },
-    {
-      "name": "🎬最大",
-      "url": "https://api.zuidapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -278,6 +273,11 @@
       "isAdult": false
     },
     {
+      "name": "🎬最大",
+      "url": "https://api.zuidapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "🎬电影天堂",
       "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "isAdult": false
@@ -338,11 +338,6 @@
       "isAdult": true
     },
     {
-      "name": "小鸡",
-      "url": "https://api.xiaojizy.live/provide/vod/",
-      "isAdult": true
-    },
-    {
       "name": "黄色仓库",
       "url": "https://hsckzy888.com/api.php/provide/vod",
       "isAdult": true
@@ -350,6 +345,11 @@
     {
       "name": "黄色仓库",
       "url": "https://hsckzy.xyz/api.php/provide/vod",
+      "isAdult": true
+    },
+    {
+      "name": "小鸡",
+      "url": "https://api.xiaojizy.live/provide/vod/",
       "isAdult": true
     }
   ],
